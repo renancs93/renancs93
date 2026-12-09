@@ -1,9 +1,6 @@
 # Olá, eu sou o Renan Silva 👋
->
 Sou AI Engineer Sênior, com atuação principalmente como Backend, especialmente com .NET, embora também já tenha atuado como FullStack. Atuo no desenvolvimento de soluções de software, arquitetura e liderança técnica, trabalhando com times e fluxos agênticos.
->
 Tenho estudado temas relevantes de IA e desenvolvimento de software, incluindo agentes, Skills, MCP e desenvolvimento orientado a especificações (SDD), e aplicado esses conhecimentos na criação de novas soluções.
->
 **Stacks e linguagens com as quais já atuei:**
 - **IA:** Agentes, MCP, Skills, SDD, Claude Code, Codex, OpenCode, Gemini
 - **Back-end:** C#, .NET Core, ASP.NET, APIs REST, RabbitMQ, Redis, TDD
@@ -13,7 +10,6 @@ Tenho estudado temas relevantes de IA e desenvolvimento de software, incluindo a
 - **Infra e DevOps:** AWS, Docker, Kubernetes, Azure DevOps, GitLab, Git
 - **Ferramentas:** OpenSearch, S3, Elastic, Kibana, Firebase, Grafana
 - **Outras linguagens:** Java, Python, Kotlin
->
 ### Ferramentas e Tecnologias
 <p>
   <img align="center" alt="C#" height="40" width="40" src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg">
